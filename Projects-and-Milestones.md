@@ -1,1 +1,1 @@
-Discussion about how projects are managed on an organizational scale.
+Speckle projects are loosely organized task collections around individual repo issues that should be completed around a certain date. For this, we use [Github Projects](https://github.com/orgs/speckleworks/projects/). Each repo should additionally define a milestone relative to the project version.
