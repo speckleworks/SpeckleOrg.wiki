@@ -1,1 +1,3 @@
 Speckle projects are loosely organized task collections around individual repo issues that should be completed around a certain date. For this, we use [Github Projects](https://github.com/orgs/speckleworks/projects/). Each repo should additionally define a milestone relative to the project version.
+
+When all if the issues in Project Milestones are completed, the PROJECT should be closed, but not the milestones. Milestones are a repo level collection of issues. For future reference, keeping milestones open gives a snapshot of what was completed.
