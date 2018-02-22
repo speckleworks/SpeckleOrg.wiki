@@ -1,0 +1,1 @@
+Discussion about how projects are managed on an organizational scale.
